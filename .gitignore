@@ -22,3 +22,8 @@ dist/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Temporary experiment output (keep the final results.json)
+*.log
+smoke*.json
+*.swp

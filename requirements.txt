@@ -1,0 +1,7 @@
+# Python 3.8 - 3.13: the standard "pygame" package works.
+# Python 3.14+: use the drop-in community edition instead (same "import pygame"):
+#     python -m pip install pygame-ce matplotlib
+pygame>=2.5; python_version < "3.14"
+pygame-ce>=2.5; python_version >= "3.14"
+# Only needed for make_figures.py (charts for the report)
+matplotlib>=3.7
