@@ -6,7 +6,7 @@ A complete two-player **Quoridor** game in Python with a **Pygame** interface an
 
 ![Human vs Human game](screenshots/human-vs-human.png)
 
-**Demo video (3–5 min):** [add the video link here]
+**Demo video:** [Watch on Google Drive](https://drive.google.com/drive/folders/1cazo7JR1oaeulrXVma1XQGicZQn5pr7L)
 
 ## The game
 

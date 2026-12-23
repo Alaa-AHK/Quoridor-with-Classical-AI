@@ -31,7 +31,7 @@ TEAM = [  # (name, ID, role)
     ("Marten Amgad Zakaria", "2200751", "Testing and integration"),
 ]
 REPO_URL = "https://github.com/Alaa-AHK/Quoridor-with-Classical-AI"
-VIDEO_URL = "[demo video link]"
+VIDEO_URL = "https://drive.google.com/drive/folders/1cazo7JR1oaeulrXVma1XQGicZQn5pr7L"
 
 LABEL = {"easy": "Easy", "medium": "Medium", "hard": "Hard", "random": "Random", "greedy": "Greedy"}
 NAVY = colors.HexColor("#1f3a68")
@@ -152,7 +152,7 @@ def build(results_path, out_path):
         ("TOPPADDING", (0, 0), (-1, -1), 6), ("BOTTOMPADDING", (0, 0), (-1, -1), 6)]))
     s += [team, Spacer(1, 0.8 * cm),
           p(f"<b>Repository:</b> <link href='{REPO_URL}' color='blue'>{REPO_URL}</link>", SUB),
-          p(f"<b>Demo video:</b> {VIDEO_URL}", SUB),
+          p(f"<b>Demo video:</b> <link href='{VIDEO_URL}' color='blue'>{VIDEO_URL}</link>", SUB),
           PageBreak()]
 
     # ============================================================ 1. introduction
